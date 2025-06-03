@@ -4,7 +4,7 @@ This repository contains the Brightest Group Galaxy (BGG) catalog derived from t
 
 ## 📁 Contents
 
-- `BGG_catalog.csv`: The main catalog file listing the properties of identified BGGs.
+- `COSMOS_WEB_BGGs_catalog.csv`: The main catalog file listing the properties of identified BGGs.
 - `scripts/`: Scripts for generating the catalog, performing crossmatching, and analysis.
 - `notebooks/`: Jupyter notebooks for visualization and scientific analysis of BGG properties.
 - `README.md`: Project documentation (you are here).
